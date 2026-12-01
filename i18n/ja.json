@@ -48,7 +48,6 @@
  "How Gloss Maze handles your data: progress stays on your device, and ads are served by Google AdMob.": "Gloss Maze のデータの扱い：進行状況は端末に保存され、広告は Google AdMob が配信します。",
  "Home": "ホーム",
  "Privacy policy": "プライバシーポリシー",
- "Effective 25 November 2026": "2026年11月25日施行",
  "The short version": "要点",
  "The game saves your progress on your device only. We don't have servers and we never receive it.": "ゲームの進行状況はあなたの端末にのみ保存されます。私たちはサーバーを持たず、受け取ることもありません。",
  "There are no accounts, and we don't ask for your name, email or any other personal details.": "アカウントはなく、名前やメールアドレスなどの個人情報をお尋ねすることもありません。",
@@ -95,5 +94,8 @@
  "If we change how the game handles information, for example by adding a new ad partner, we will update this page and change the effective date at the top. Significant changes will also be noted in the app's release notes.": "新しい広告パートナーの追加など、情報の扱いを変更する場合は、このページと冒頭の施行日を更新します。大きな変更はアプリのリリースノートでもお知らせします。",
  "Contact": "お問い合わせ",
  "Narek Sargsyan<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>": "Narek Sargsyan<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>",
- "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">ホーム</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>"
+ "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">ホーム</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>",
+ "Effective 1 December 2026": "2026年12月1日施行",
+ "Report an ad": "広告を報告",
+ "If you see an ad that seems inappropriate or not suitable for your age, please tell us: open the game's Settings (the gear button) and tap <em>Report an ad</em>, or email <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>. Describe the ad and, if you can, attach a screenshot. We review every report and can block that advertiser or type of ad.": "不適切な広告や年齢にふさわしくない広告を見かけたら、お知らせください。ゲームの設定（歯車のボタン）を開いて<em>広告を報告</em>をタップするか、<a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> までメールしてください。広告の内容を書き、可能ならスクリーンショットを添付してください。すべての報告を確認し、その広告主や広告の種類をブロックできます。"
 }

@@ -48,7 +48,6 @@
  "How Gloss Maze handles your data: progress stays on your device, and ads are served by Google AdMob.": "Как Gloss Maze обращается с данными: прогресс хранится на устройстве, рекламу показывает Google AdMob.",
  "Home": "Главная",
  "Privacy policy": "Политика конфиденциальности",
- "Effective 25 November 2026": "Действует с 25 ноября 2026 г.",
  "The short version": "Коротко",
  "The game saves your progress on your device only. We don't have servers and we never receive it.": "Игра сохраняет прогресс только на твоём устройстве. У нас нет серверов, и мы его никогда не получаем.",
  "There are no accounts, and we don't ask for your name, email or any other personal details.": "Аккаунтов нет, и мы не спрашиваем имя, почту или другие личные данные.",
@@ -95,5 +94,8 @@
  "If we change how the game handles information, for example by adding a new ad partner, we will update this page and change the effective date at the top. Significant changes will also be noted in the app's release notes.": "Если мы изменим обращение игры с информацией, например добавим нового рекламного партнёра, мы обновим эту страницу и дату вверху. О существенных изменениях будет сказано и в описании обновления приложения.",
  "Contact": "Контакты",
  "Narek Sargsyan<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>": "Нарек Саргсян<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>",
- "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">Главная</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>"
+ "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">Главная</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>",
+ "Effective 1 December 2026": "Действует с 1 декабря 2026 г.",
+ "Report an ad": "Пожаловаться на рекламу",
+ "If you see an ad that seems inappropriate or not suitable for your age, please tell us: open the game's Settings (the gear button) and tap <em>Report an ad</em>, or email <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>. Describe the ad and, if you can, attach a screenshot. We review every report and can block that advertiser or type of ad.": "Если вы увидели рекламу, которая кажется неуместной или не подходит для вашего возраста, сообщите нам: откройте настройки игры (кнопка с шестерёнкой) и нажмите <em>Пожаловаться на рекламу</em> или напишите на <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>. Опишите рекламу и, если можете, приложите снимок экрана. Мы проверяем каждое обращение и можем заблокировать этого рекламодателя или такой тип рекламы."
 }

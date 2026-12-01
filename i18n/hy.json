@@ -48,7 +48,6 @@
  "How Gloss Maze handles your data: progress stays on your device, and ads are served by Google AdMob.": "Ինչպես է Gloss Maze-ը վարվում տվյալների հետ․ առաջընթացը մնում է սարքում, գովազդը ցուցադրում է Google AdMob-ը։",
  "Home": "Գլխավոր",
  "Privacy policy": "Գաղտնիության քաղաքականություն",
- "Effective 25 November 2026": "Ուժի մեջ է 2026 թ. նոյեմբերի 25-ից",
  "The short version": "Կարճ ասած",
  "The game saves your progress on your device only. We don't have servers and we never receive it.": "Խաղը պահում է առաջընթացը միայն քո սարքում։ Մենք սերվերներ չունենք և այն երբեք չենք ստանում։",
  "There are no accounts, and we don't ask for your name, email or any other personal details.": "Հաշիվներ չկան, և մենք չենք հարցնում անունդ, էլ. փոստդ կամ այլ անձնական տվյալներ։",
@@ -95,5 +94,8 @@
  "If we change how the game handles information, for example by adding a new ad partner, we will update this page and change the effective date at the top. Significant changes will also be noted in the app's release notes.": "Եթե փոխենք, թե ինչպես է խաղը վարվում տեղեկատվության հետ, օրինակ՝ ավելացնենք նոր գովազդային գործընկեր, կթարմացնենք այս էջը և վերևի ամսաթիվը։ Էական փոփոխությունները կնշվեն նաև հավելվածի թարմացման նկարագրությունում։",
  "Contact": "Կապ",
  "Narek Sargsyan<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>": "Նարեկ Սարգսյան<br/><a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>",
- "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">Գլխավոր</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>"
+ "<a href=\"./\">Home</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>": "<a href=\"./\">Գլխավոր</a> <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> <a href=\"https://www.youtube.com/@joytap_games\" rel=\"noopener\">YouTube</a>",
+ "Effective 1 December 2026": "Ուժի մեջ է 2026 թ. դեկտեմբերի 1-ից",
+ "Report an ad": "Բողոքել գովազդի մասին",
+ "If you see an ad that seems inappropriate or not suitable for your age, please tell us: open the game's Settings (the gear button) and tap <em>Report an ad</em>, or email <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a>. Describe the ad and, if you can, attach a screenshot. We review every report and can block that advertiser or type of ad.": "Եթե տեսնում եք գովազդ, որն անտեղի է թվում կամ չի համապատասխանում ձեր տարիքին, տեղեկացրեք մեզ․ բացեք խաղի Կարգավորումները (ատամնանիվի կոճակը) և սեղմեք <em>Բողոքել գովազդի մասին</em>, կամ գրեք <a href=\"mailto:glossmaze.support@gmail.com\">glossmaze.support@gmail.com</a> հասցեին։ Նկարագրեք գովազդը և, եթե հնարավոր է, կցեք էկրանի նկար։ Մենք ուսումնասիրում ենք յուրաքանչյուր բողոք և կարող ենք արգելափակել այդ գովազդատուին կամ գովազդի տեսակը։"
 }
