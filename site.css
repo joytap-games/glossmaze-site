@@ -185,7 +185,7 @@ a:hover { text-decoration-color: var(--paint); }
   .board .ball.bump b { animation: none; }
 }
 
-/* ---------- Store badge (coming soon, not a link yet) ---------- */
+/* ---------- Store badges: a link once the game is live, a plain badge while it is coming soon ---------- */
 .store-badge {
   display: inline-flex; align-items: center; gap: 10px;
   min-height: 58px; padding: 8px 20px 8px 14px;
@@ -197,6 +197,11 @@ a:hover { text-decoration-color: var(--paint); }
 .store-badge svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
 .store-badge small { display: block; font: 500 12.5px/1.2 'Fredoka', sans-serif; letter-spacing: 0; opacity: 0.8; }
 .store-badge.quiet { background: var(--wall-top); color: var(--ink); box-shadow: 0 6px 0 var(--wall-side); }
+a.store-badge { text-decoration: none; transition: transform 0.12s ease, box-shadow 0.12s ease; }
+a.store-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 0 color-mix(in srgb, var(--ink) 60%, black); }
+a.store-badge:active { transform: translateY(4px); box-shadow: 0 2px 0 color-mix(in srgb, var(--ink) 60%, black); }
+a.store-badge:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { a.store-badge { transition: none; } }
 
 /* ---------- Screens ---------- */
 .screens { padding: 72px 0 80px; overflow: hidden; }
