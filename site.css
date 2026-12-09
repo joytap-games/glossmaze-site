@@ -185,21 +185,22 @@ a:hover { text-decoration-color: var(--paint); }
   .board .ball.bump b { animation: none; }
 }
 
-/* ---------- Store badges: a link once the game is live, a plain badge while it is coming soon ---------- */
+/* ---------- Store badges: drawn like the official App Store and Google Play badges ---------- */
 .store-badge {
-  display: inline-flex; align-items: center; gap: 10px;
-  min-height: 58px; padding: 8px 20px 8px 14px;
-  border-radius: 16px;
-  background: var(--ink); color: #fff;
-  box-shadow: 0 6px 0 color-mix(in srgb, var(--ink) 60%, black);
-  font: 600 22px/1.05 'Fredoka', sans-serif; letter-spacing: -0.01em;
+  display: inline-flex; align-items: center; gap: 9px;
+  height: 56px; padding: 0 18px 0 13px;
+  border-radius: 11px; border: 1px solid #a6a6a6;
+  background: #000; color: #fff;
+  font: 600 23px/1.05 -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: -0.015em; white-space: nowrap;
 }
-.store-badge svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
-.store-badge small { display: block; font: 500 12.5px/1.2 'Fredoka', sans-serif; letter-spacing: 0; opacity: 0.8; }
-.store-badge.quiet { background: var(--wall-top); color: var(--ink); box-shadow: 0 6px 0 var(--wall-side); }
-a.store-badge { text-decoration: none; transition: transform 0.12s ease, box-shadow 0.12s ease; }
-a.store-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 0 color-mix(in srgb, var(--ink) 60%, black); }
-a.store-badge:active { transform: translateY(4px); box-shadow: 0 2px 0 color-mix(in srgb, var(--ink) 60%, black); }
+.store-badge svg { width: 28px; height: 28px; flex: none; }
+.store-badge.ap svg { width: 30px; height: 30px; margin-top: -3px; }
+.store-badge small { display: block; font: 400 11.5px/1.25 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.01em; }
+.store-badge.gp small { text-transform: uppercase; font-size: 10.5px; letter-spacing: 0.04em; }
+a.store-badge { text-decoration: none; transition: transform 0.12s ease, background-color 0.12s ease; }
+a.store-badge:hover { transform: translateY(-2px); background: #1a1a1a; }
+a.store-badge:active { transform: translateY(1px); }
 a.store-badge:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { a.store-badge { transition: none; } }
 
