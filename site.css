@@ -185,7 +185,7 @@ a:hover { text-decoration-color: var(--paint); }
   .board .ball.bump b { animation: none; }
 }
 
-/* ---------- Store badges: drawn like the official App Store and Google Play badges ---------- */
+/* ---------- Store badges: App Store drawn like Apple's badge; Google Play is Google's own badge artwork ---------- */
 .store-badge {
   display: inline-flex; align-items: center; gap: 9px;
   height: 56px; padding: 0 18px 0 13px;
@@ -197,12 +197,24 @@ a:hover { text-decoration-color: var(--paint); }
 .store-badge svg { width: 28px; height: 28px; flex: none; }
 .store-badge.ap svg { width: 30px; height: 30px; margin-top: -3px; }
 .store-badge small { display: block; font: 400 11.5px/1.25 -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.01em; }
-.store-badge.gp small { text-transform: uppercase; font-size: 10.5px; letter-spacing: 0.04em; }
 a.store-badge { text-decoration: none; transition: transform 0.12s ease, background-color 0.12s ease; }
 a.store-badge:hover { transform: translateY(-2px); background: #1a1a1a; }
 a.store-badge:active { transform: translateY(1px); }
 a.store-badge:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { a.store-badge { transition: none; } }
+
+/* Google Play: the official badge image, cropped to its own edge and sized like the App Store badge.
+   gplay-a = English/Armenian artwork (41px padding all round), gplay-b = other languages (29px top/bottom). */
+.gplay { --badge-h: 56px; position: relative; display: inline-block; flex: none; height: var(--badge-h); overflow: hidden; border-radius: 11px; transition: transform 0.12s ease; }
+.gplay img { position: absolute; max-width: none; width: auto; }
+.gplay-a { width: calc(var(--badge-h) * 564 / 168); }
+.gplay-a img { height: calc(var(--badge-h) * 250 / 168); left: calc(var(--badge-h) * -41 / 168); top: calc(var(--badge-h) * -41 / 168); }
+.gplay-b { width: calc(var(--badge-h) * 646 / 192); }
+.gplay-b img { height: calc(var(--badge-h) * 250 / 192); left: 0; top: calc(var(--badge-h) * -29 / 192); }
+.gplay:hover { transform: translateY(-2px); }
+.gplay:active { transform: translateY(1px); }
+.gplay:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; overflow: visible; }
+@media (prefers-reduced-motion: reduce) { .gplay { transition: none; } }
 
 /* ---------- Screens ---------- */
 .screens { padding: 72px 0 80px; overflow: hidden; }
