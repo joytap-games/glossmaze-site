@@ -81,6 +81,7 @@
  "Device and other identifiers",
  "Your device's advertising identifier (Android advertising ID, or Apple's IDFA if you allow tracking) and similar app or device identifiers.",
  "Google says this data is encrypted in transit. To learn more, see <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses information from sites or apps that use its services</a>.",
+ "When AdMob has no ad ready, the ad may come from Unity Ads (Unity Technologies) instead. Unity's SDK collects similar data (IP address, ad interactions, diagnostics and device identifiers) to show and measure ads and prevent fraud, and it follows the same choice you make in Google's consent form. <a href=\"https://unity.com/legal/game-player-and-app-user-privacy-policy\">Unity Privacy Policy</a>",
  "Your choices about ads",
  "<strong>In the EEA, the UK and Switzerland:</strong> when you first open the game, Google's consent form asks whether ads may use your data for personalisation. You can change your answer at any time in the game's Settings (the gear button), under <em>Privacy settings</em>.",
  "<strong>On iPhone and iPad:</strong> the game asks for permission to track you, using Apple's App Tracking Transparency prompt. If you choose <em>Ask App Not to Track</em>, your device's advertising identifier (IDFA) is not shared and ads are not personalised using it. You can change this later in Settings › Privacy &amp; Security › Tracking.",
